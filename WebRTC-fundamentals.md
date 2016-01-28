@@ -1,5 +1,3 @@
-# **WebRTC fundamentals**
-
 **What is WebRTC?**
 
 In general it's a protocol that can be used to transfer (live) audio and/or video content between native clients and/or web clients over the network. It is also capable of establishing data channels. WebRTC is mainly built on libjingle, which is the base of Google's XMPP protocol.
